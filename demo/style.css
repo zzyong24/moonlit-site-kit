@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#183b35;font:16px/1.6 system-ui,sans-serif}
+header,main{margin:0 auto;width:min(1050px,91vw)}
+header,footer,.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:23px 0;border-bottom:1px solid #d2d9d2}
+header strong{font-size:18px;letter-spacing:.015em}
+header span{padding:0 5px;color:#87a6a0}
+small{font-size:13px;background:#dcebe2;padding:5px 12px;border-radius:999px}
+.intro{margin:clamp(24px,4vw,52px) 0 22px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4.2vw,46px);line-height:1.3;font-weight:680;letter-spacing:-.025em}
+.intro p,footer,.help{color:#526c65;font-size:15px;margin-top:9px}
+a{color:#165b49;text-underline-offset:.25em}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:17px}
+nav a, .toolbar button{padding:9px 16px;min-height:44px;line-height:24px;border:1px solid #c9d4ca;border-radius:999px;font:inherit;font-size:14px;background:#fff;color:#144e42;cursor:pointer;text-decoration:none}
+nav a[aria-current]{color:#fff;background:#183b35;border-color:#183b35}
+.layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:start}
+.card{background:white;border:1px solid #dfe5de;border-radius:22px;padding:clamp(17px,2.6vw,31px);box-shadow:0 12px 20px #152d2504}
+.tag{letter-spacing:.02em;font-size:14px;font-weight:600}
+canvas{width:100%;height:auto;display:block;border-radius:12px;margin:14px 0 18px}
+.help{font-size:14px}
+h2{font-size:23px;line-height:1.4;margin-bottom:15px}
+#cashier,output:not([hidden]){display:block;margin-top:12px;border-radius:12px;background:#f6eddf;padding:15px;color:#68431d;font-size:14px}
+#cashier[hidden]{display:none}
+#cashier p{margin:.25rem 0 .75rem}
+#cashier .toolbar{justify-content:flex-start}
+footer{margin:20px 0 30px;font-size:14px}
+#counters{overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #a55127;outline-offset:3px}
+@media(max-width:730px){.layout{grid-template-columns:minmax(0,1fr);gap:14px}header{padding:16px 0}nav a,.toolbar button{padding:9px 12px;font-size:13px}header strong{font-size:16px}.left canvas{max-height:180px;object-fit:cover}.intro p{font-size:14px}.help{font-size:13px}}

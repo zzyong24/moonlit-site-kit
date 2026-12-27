@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moonlit · 下载与预览演练</title>
+  <link rel="stylesheet" href="/src/panel.css">
+  <link rel="stylesheet" href="/demo/style.css">
+  <script type="module" src="/demo/main.mjs"></script>
+</head>
+<body>
+  <header><strong>Moonlit <span>/</span> 工具站组件</strong><small>离线演练</small></header>
+  <main>
+    <div class="intro">
+      <h1>从预览到下载</h1>
+      <p>使用内置色样与模拟回执。图片不出浏览器，不连接商户或模型。</p>
+    </div>
+    <nav aria-label="演练类型">
+      <a href="/" id="full">预览 + 支付</a>
+      <a href="/?site=tiles" id="simple">仅支付</a>
+      <a href="/?lang=en" id="english">英文面板</a>
+    </nav>
+    <div class="layout">
+      <section class="card left">
+        <p class="tag" id="caption">本地色样</p>
+        <canvas id="sample" width="640" height="400" aria-label="示例色样"></canvas>
+        <div class="toolbar">
+          <button type="button" id="swap">切换色样</button>
+          <button type="button" id="local" hidden>查看本地版</button>
+        </div>
+        <p id="hint" class="help"></p>
+      </section>
+      <section class="card right" aria-labelledby="title">
+        <h2 id="title">下载配色表</h2>
+        <div id="widget"></div>
+        <div id="cashier" hidden>
+          <strong>模拟收银台</strong>
+          <p>选择回调结果后，再点「核对付款结果」。</p>
+          <div class="toolbar">
+            <button type="button" id="complete">模拟支付成功</button>
+            <button type="button" id="cancel">模拟取消</button>
+          </div>
+        </div>
+        <output id="download" hidden></output>
+      </section>
+    </div>
+    <footer>
+      <p id="counters"></p><a href="" id="reset">重置演练</a>
+    </footer>
+  </main>
+</body>
+</html>

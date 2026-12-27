@@ -1,0 +1,15 @@
+{
+  "slug": "tilepress",
+  "host": "tiles.example",
+  "siteId": "s_tilepressdemo1",
+  "note": "Print-ready tile layout",
+  "products": [
+    {
+      "key": "tile-duo",
+      "name": "Two printable layouts",
+      "price": 650,
+      "credits": 2
+    }
+  ],
+  "ai": null
+}

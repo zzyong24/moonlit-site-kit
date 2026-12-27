@@ -1,0 +1,25 @@
+{
+  "name": "moonlit-site-kit",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A practical launch playbook, local project templates and reusable checkout and image preview components for web tools.",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./config": "./src/config.mjs",
+    "./relay": "./worker/relay.mjs"
+  },
+  "scripts": {
+    "kit": "node bin/site.mjs",
+    "new": "node bin/site.mjs new",
+    "status": "node bin/site.mjs status",
+    "build:site": "node bin/site.mjs build",
+    "verify:site": "node bin/site.mjs verify",
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node demo/serve.mjs",
+    "build": "node bin/build.mjs examples/paint.json dist/paint"
+  }
+}
